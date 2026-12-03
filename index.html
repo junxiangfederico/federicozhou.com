@@ -1,57 +1,32 @@
-<!DOCTYPE HTML>
-<!--
-	Aerial by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!DOCTYPE html>
 <html lang="en">
-	<head meta name="Federico Zhou's Personal Website">
-		<title>Federico Zhou's Personal Website</title>
-		<link rel="icon" href="assets/images/siteThumbnail.png">
+	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1"/> 
-			<!--user-scalable=no" /> --> 
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Federico Zhou's Personal Website</title>
+		<meta name="description" content="The personal website of Federico Zhou." />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#0b0b0b" />
+		<link rel="icon" href="assets/images/siteThumbnail.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" />
+		<link rel="stylesheet" href="assets/css/site.css" />
 	</head>
-	<body class="is-preload">
-		<div id="wrapper">
-			<!-- <div id="bg"></div>--> 
-			<div id="overlay"></div>
-			<div id="main">
-                
+	<body>
+		<header class="top-banner">
+			<h1 class="banner-name">(Jun Xiang) Federico Zhou</h1>
+			<h3>|</h3>
+			<p class="banner-role">Backend developer @ <a href="https://wise.com/">Wise</a></p>
+		</header>
 
-				<!-- Header --> 
-					<header id="header" style="color:black">
-                    
-						<h1>Welcome to Federico Zhou's </h1> <br/><h1>Personal Website</h1> 
-						<nav>
-							<ul>
-								<li><a href="https://github.com/junxiangfederico" class="icon brands fa-github" ><span class="label">Github</span></a></li>
-								<li><a href="https://www.instagram.com/jxfzahhhnyaaa/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="https://www.linkedin.com/in/federico-zhou-b10a351b4/" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
-							</ul>
-							<br>
-							<hr style="width:50%", size="5", color = "black"> 
-							<br>
-								<ul >
-                                    <li><a class="wpbutton" href="https://federicozhou.com/assets/cv/FedericoZhouWiseResume.pdf">CV</a></li>
-								</ul>
-						</nav>
-					</header>
-                    
-				<!-- Footer
-					<footer id="footer">
-						<span class="copyright">&copy; Untitled. Design: <a href="http://html5up.net">HTML5 UP</a>.</span>
-					</footer>
-				 -->
-                </div> 
-			</div>
-		</div>
-		<script>
-			window.onload = function() { document.body.classList.remove('is-preload'); }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
+		<main class="hero">
+			<nav class="nav" aria-label="Links">
+				<a class="button" href="https://github.com/junxiangfederico">github</a>
+				<a class="button" href="https://www.instagram.com/jxfzahhhnyaaa/">instagram</a>
+				<a class="button" href="https://www.linkedin.com/in/federico-zhou-b10a351b4/">linkedin</a>
+				<a class="button button-cv" href="assets/cv/FedericoZhouWiseResume.pdf">cv</a>
+			</nav>
+		</main>
 	</body>
 </html>
